@@ -1,0 +1,19 @@
+{
+  "actorSpecification": 1,
+  "name": "usaspending-federal-contract-awards-api",
+  "title": "USASpending.gov Federal Contract Awards & Prime Winners",
+  "description": "Fast zero-proxy USASpending.gov API v2 scraper: awarded US federal contracts, prime contractors, exact USD amounts, agencies, NAICS, recompete end dates & grants with onlyNew monitoring at $5/1k.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 4096,
+  "defaultMemoryMbytes": 512,
+  "dockerfile": "../Dockerfile",
+  "dockerContextDir": "../",
+  "readme": "../README.md",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}

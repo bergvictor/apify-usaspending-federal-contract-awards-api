@@ -1,0 +1,46 @@
+# USASpending.gov Federal Contract Awards & Prime Winners
+
+Fast, zero-proxy **USASpending.gov API v2 scraper** — extract awarded US federal contracts, prime contractor winners, exact USD award values, awarding agencies, NAICS codes, recompete expiration dates (`End Date`), and federal grants at **`$5 / 1,000` awards**.
+
+Try a free live browser search (no signup) at **[vimplement-tools.pages.dev/usaspending-awards/](https://vimplement-tools.pages.dev/usaspending-awards/)**, then automate GovCon prime-contractor research & recompete tracking here.
+
+## What This Actor Extracts
+
+- **Official USASpending.gov API v2:** Direct JSON queries with zero browsers, zero proxies, and zero API keys required.
+- **Contracts, IDVs & Federal Grants:** Switch `awardCategory` between `contracts`, `grants`, and `idvs` — filter by `naicsCodes` (`541511`, `541512`, `541330`), `keywords`, `recipientName` (track Palantir, Anduril, Booz Allen, IBM, or any prime), `agency`, and `minAwardAmountUsd`.
+- **Recompete & Subcontracting Intelligence:** Extracts exact `awardAmountUsd`, `startDate`, `endDate` (recompete window), `awardType`, `state`, clean `description`, and direct `usaspending.gov/award/{id}` links.
+- **Delta Monitoring (`onlyNew: true`):** Persists seen USASpending internal IDs in a named Apify Key-Value Store (`usaspending-seen`) so daily GovCon pipelines only emit and charge for newly reported awards.
+
+## Transparent Pay-Per-Event Pricing
+
+- **Actor start:** `$0.001`
+- **Per extracted award (`award-extracted`):** `$0.005` (`$5` per `1,000` awards — already-seen `onlyNew` awards are free).
+
+## Example Input
+
+```json
+{
+  "awardCategory": "contracts",
+  "naicsCodes": ["541511"],
+  "minAwardAmountUsd": 500000,
+  "daysBack": 120,
+  "maxResults": 15
+}
+```
+
+## Use with MCP (Claude Desktop, Cursor, Windsurf) & n8n
+
+```text
+https://mcp.apify.com/?actors=vimplement/usaspending-federal-contract-awards-api
+```
+
+Grab ready-to-import **n8n workflows & MCP configs for all 16 zero-proxy Actors** in [vimplement-mcp-toolkit](https://github.com/bergvictor/vimplement-mcp-toolkit) or try all **12 free live browser checkers** at [vimplement-tools.pages.dev](https://vimplement-tools.pages.dev).
+
+---
+
+### More Fast Zero-Proxy Actors by Victor (`vimplement`)
+- **[SAM.gov US Federal Contracts API](https://apify.com/vimplement/sam-gov-federal-contracts-api)** (`$5/1k`) — Open US RFPs & `.gov`/`.mil` officer emails
+- **[EU & Norway TED Public Tenders API](https://apify.com/vimplement/eu-ted-public-procurement-tenders-api)** (`$5/1k`) — Active EU/Nordic tenders & buyer emails
+- **[SEC Form D Startup Funding Leads](https://apify.com/vimplement/sec-form-d-startup-funding-leads-api)** (`$8/1k`) — Private USD rounds, CEOs & phones
+- **[ClinicalTrials.gov Studies & PI Contacts](https://apify.com/vimplement/clinicaltrials-gov-studies-contacts-api)** (`$4/1k`) — Recruiting biotech trials & emails
+- **[FDA 510(k) Medical Devices & Recalls](https://apify.com/vimplement/openfda-medical-devices-recalls-api)** (`$4/1k`) — Clearances & Class I recalls

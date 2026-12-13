@@ -1,0 +1,7 @@
+{
+  "awardCategory": "contracts",
+  "naicsCodes": ["541511"],
+  "minAwardAmountUsd": 500000,
+  "daysBack": 120,
+  "maxResults": 15
+}

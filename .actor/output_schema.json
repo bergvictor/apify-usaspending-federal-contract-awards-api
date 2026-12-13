@@ -1,0 +1,16 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "USASpending.gov Awards Run Summary",
+  "properties": {
+    "summary": {
+      "type": "string",
+      "title": "Summary JSON",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+    },
+    "awards": {
+      "type": "string",
+      "title": "Extracted Federal Awards Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

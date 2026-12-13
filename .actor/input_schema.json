@@ -1,0 +1,83 @@
+{
+  "title": "USASpending.gov Federal Contract Awards & Prime Winners Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "awardCategory": {
+      "title": "Award Category",
+      "type": "string",
+      "description": "Type of federal awards to search: 'contracts' (Definitive, Delivery Orders, POs), 'grants' (Federal Grants), or 'idvs' (Indefinite Delivery Vehicles).",
+      "enum": ["contracts", "grants", "idvs"],
+      "prefill": "contracts",
+      "default": "contracts"
+    },
+    "keywords": {
+      "title": "Keywords (Optional)",
+      "type": "array",
+      "description": "Optional search keywords matching award descriptions (e.g. 'cybersecurity', 'cloud', 'artificial intelligence', 'software').",
+      "editor": "stringList",
+      "default": []
+    },
+    "naicsCodes": {
+      "title": "NAICS Codes (Optional)",
+      "type": "array",
+      "description": "Optional 6-digit NAICS industry codes (e.g. '541511' Custom Computer Programming, '541512' Systems Design, '541330' Engineering).",
+      "editor": "stringList",
+      "prefill": ["541511"],
+      "default": []
+    },
+    "recipientName": {
+      "title": "Prime Contractor / Recipient Name (Optional)",
+      "type": "string",
+      "description": "Optional company or recipient name search (e.g. 'Palantir', 'Anduril', 'Booz Allen', 'IBM', 'Lockheed').",
+      "editor": "textfield",
+      "default": ""
+    },
+    "agency": {
+      "title": "Awarding Agency (Optional)",
+      "type": "string",
+      "description": "Optional exact US federal toptier awarding agency name (e.g. 'Department of Defense', 'Department of Veterans Affairs', 'Department of Homeland Security').",
+      "editor": "textfield",
+      "default": ""
+    },
+    "minAwardAmountUsd": {
+      "title": "Minimum Award Amount (USD)",
+      "type": "number",
+      "description": "Optional minimum USD award value (e.g. 1000000 for $1M+ awards).",
+      "minimum": 0,
+      "prefill": 500000,
+      "default": 0
+    },
+    "daysBack": {
+      "title": "Days Back",
+      "type": "integer",
+      "description": "Lookback window in calendar days from today (7 to 730).",
+      "minimum": 7,
+      "maximum": 730,
+      "prefill": 120,
+      "default": 90
+    },
+    "onlyNew": {
+      "title": "Only Return New Awards (Delta Monitor)",
+      "type": "boolean",
+      "description": "Persist seen USASpending internal award IDs in a named Apify Key-Value Store so daily GovCon & recompete monitors only emit and charge for newly reported awards.",
+      "default": false
+    },
+    "stateStoreName": {
+      "title": "State Key-Value Store Name",
+      "type": "string",
+      "description": "Named Apify Key-Value Store used to persist seen award IDs when onlyNew is enabled.",
+      "editor": "textfield",
+      "default": "usaspending-seen"
+    },
+    "maxResults": {
+      "title": "Max Awards",
+      "type": "integer",
+      "description": "Maximum number of awards to return (1 to 500).",
+      "minimum": 1,
+      "maximum": 500,
+      "prefill": 15,
+      "default": 25
+    }
+  }
+}
