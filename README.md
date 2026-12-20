@@ -1,5 +1,8 @@
 # USASpending.gov Federal Contract Awards & Prime Winners
 
+[![Watch 45s Live Demo on YouTube](https://img.youtube.com/vi/uVXlDTOy-Bs/maxresdefault.jpg)](https://youtu.be/uVXlDTOy-Bs)
+> **Watch the live walkthrough:** [USASpending.gov Federal Contract Awards & Prime Winners API ($5/1k | n8n + MCP Demo)](https://youtu.be/uVXlDTOy-Bs)
+
 Fast, zero-proxy **USASpending.gov API v2 scraper** — extract awarded US federal contracts, prime contractor winners, exact USD award values, awarding agencies, NAICS codes, recompete expiration dates (`End Date`), and federal grants at **`$5 / 1,000` awards** (`$0.005/award`, `$0/mo` minimum).
 
 > **Try free & compare before you automate:**
