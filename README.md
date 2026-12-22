@@ -7,8 +7,8 @@ Fast, zero-proxy **USASpending.gov API v2 scraper** — extract awarded US feder
 
 > **Try free & compare before you automate:**
 > - **Free Live Browser Checker (zero signup):** [Free USASpending.gov Contract Awards Lookup](https://vimplement-tools.pages.dev/usaspending-awards/)
-> - **BOFU Comparison & Guide:** [GovCon & Public Tenders API Suite (USASpending + SAM.gov + EU TED)](https://vimplement-tools.pages.dev/govcon-tenders-api/) · [SAM.gov + EU TED Automated n8n Alerts Guide](https://vimplement-tools.pages.dev/guides/sam-gov-eu-ted-tenders-n8n-alerts/)
-> - **Ecosystem & Setup:** [22 Free Tools](https://vimplement-tools.pages.dev) · [22 MIT n8n Workflows](https://vimplement-tools.pages.dev/n8n-templates/) · [22 Live APIs](https://apify.com/vimplement) · [Done-For-You 48h Pipeline Setup (`$299` flat)](https://vimplement-tools.pages.dev/dfy-setup/?preset=govcon)
+> - **BOFU Comparison, Guide & MIT MCP:** [GovCon & Public Tenders API Suite (USASpending + SAM.gov + EU TED)](https://vimplement-tools.pages.dev/govcon-tenders-api/) · [SAM.gov + EU TED Automated n8n Alerts Guide](https://vimplement-tools.pages.dev/guides/sam-gov-eu-ted-tenders-n8n-alerts/) · [Standalone MIT GovCon MCP Server](https://github.com/bergvictor/govcon-mcp-server)
+> - **Ecosystem & Setup:** [22 Free Tools](https://vimplement-tools.pages.dev) · [22 MIT n8n Workflows](https://vimplement-tools.pages.dev/n8n-templates/) · [22 Live APIs](https://apify.com/vimplement) · [Async Done-For-You 48h Setup (`$299` flat)](https://vimplement-tools.pages.dev/dfy-setup/?preset=govcon)
 
 ## Why Use This API vs `$5,000–$15,000/yr` GovWin & Bloomberg Gov
 
@@ -40,7 +40,8 @@ Add this to Claude Desktop, Claude Code, Cursor, VS Code, or Windsurf (or genera
 ```
 
 - **n8n Synchronous Endpoint:** `POST https://api.apify.com/v2/acts/vimplement~usaspending-federal-contract-awards-api/run-sync-get-dataset-items`
-- **Done-For-You 48h GovCon Pipeline (`$299` flat):** [Get daily award & recompete alerts wired into Slack, HubSpot, Clay, or n8n](https://vimplement-tools.pages.dev/dfy-setup/?preset=govcon) — `$0` retainer.
+- **Standalone MIT Local MCP Server:** [github.com/bergvictor/govcon-mcp-server](https://github.com/bergvictor/govcon-mcp-server) — zero-key open-source `stdio` MCP server (`io.github.bergvictor/govcon-mcp-server`) covering USASpending, SAM.gov, EU/Norway TED & Federal Register.
+- **Optional Done-For-You 48h Async GovCon Pipeline (`$299` flat):** [Request an async daily award & recompete alert pipeline wired into Slack, HubSpot, Clay, or n8n](https://vimplement-tools.pages.dev/dfy-setup/?preset=govcon) — `$0` retainer, no calls required.
 
 ## What This Actor Extracts
 
@@ -73,8 +74,10 @@ Connect this Actor alongside all **22 Live APIs** in seconds:
 - **Official Global MCP Registry (`v1.22.0`):** [`io.github.bergvictor/vimplement-mcp-toolkit`](https://registry.modelcontextprotocol.io/v0/servers?search=vimplement) — live listing in the official Model Context Protocol Registry.
 - **Interactive MCP Config Generator:** [vimplement-tools.pages.dev/mcp-server/](https://vimplement-tools.pages.dev/mcp-server/) — 1-click copy configs for Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, and n8n.
 - **22 Free MIT n8n Workflows:** [vimplement-tools.pages.dev/n8n-templates/](https://vimplement-tools.pages.dev/n8n-templates/) — 1-click copy or download ready-to-import JSON templates (also on [GitHub](https://github.com/bergvictor/vimplement-mcp-toolkit)).
+- **Standalone MIT GovCon MCP Server:** [github.com/bergvictor/govcon-mcp-server](https://github.com/bergvictor/govcon-mcp-server) — open-source zero-key `stdio` MCP server in the Official Global MCP Registry (`io.github.bergvictor/govcon-mcp-server`).
+- **Technical Guide:** [SAM.gov + EU TED Automated n8n Alerts Guide](https://vimplement-tools.pages.dev/guides/sam-gov-eu-ted-tenders-n8n-alerts/) — wire federal contract awards, recompetes, and active solicitations into automated n8n workflows.
 - **22 Free Live Browser Tools:** [vimplement-tools.pages.dev](https://vimplement-tools.pages.dev) — zero-signup live checkers including our [USASpending.gov Contract Awards Lookup](https://vimplement-tools.pages.dev/usaspending-awards/).
-- **Done-For-You 48h Pipeline Setup (`$299` flat):** [Book a custom GovCon / Slack / HubSpot / Clay / n8n setup](https://vimplement-tools.pages.dev/dfy-setup/?preset=govcon) — live in 48 hours, fixed price, no retainers.
+- **Optional Done-For-You 48h Async Pipeline Setup (`$299` flat):** [Request an async USASpending / GovCon Slack, HubSpot, Clay, or n8n setup](https://vimplement-tools.pages.dev/dfy-setup/?preset=govcon) — delivered async in 48 hours, fixed price, no calls or retainers.
 
 ---
 
