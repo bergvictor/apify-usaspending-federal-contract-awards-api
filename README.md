@@ -1,9 +1,9 @@
 # USASpending.gov Federal Contract Awards & Prime Winners
 
 [![Watch 45s Live Demo on YouTube](https://img.youtube.com/vi/uVXlDTOy-Bs/maxresdefault.jpg)](https://youtu.be/uVXlDTOy-Bs)
-> **Watch the live walkthrough:** [USASpending.gov Federal Contract Awards & Prime Winners API ($5/1k | n8n + MCP Demo)](https://youtu.be/uVXlDTOy-Bs)
+> **Watch the live walkthrough:** [USASpending.gov Federal Contract Awards & Prime Winners API ($3/1k | n8n + MCP Demo)](https://youtu.be/uVXlDTOy-Bs)
 
-Fast, zero-proxy **USASpending.gov API v2 scraper** — extract awarded US federal contracts, prime contractor winners, exact USD award values, awarding agencies, NAICS codes, recompete expiration dates (`End Date`), and federal grants at **`$5 / 1,000` awards** (`$0.005/award`, `$0/mo` minimum).
+Fast, zero-proxy **USASpending.gov API v2 scraper** — extract awarded US federal contracts, prime contractor winners, exact USD award values, awarding agencies, NAICS codes, recompete expiration dates (`End Date`), and federal grants at **`$3 / 1,000` awards** (`$0.003/award` on Free; down to **`$1.80 / 1,000`** on Gold — up to 40% off, `$0.00005` start, `$0/mo` minimum).
 
 > **Try free & compare before you automate:**
 > - **Free Live Browser Checker (zero signup):** [Free USASpending.gov Contract Awards Lookup](https://vimplement-tools.pages.dev/usaspending-awards/)
@@ -14,7 +14,7 @@ Fast, zero-proxy **USASpending.gov API v2 scraper** — extract awarded US feder
 
 | Feature | This Actor (`vimplement`) | GovWin / Bloomberg Gov | DIY `usaspending.gov` Scripts |
 | --- | --- | --- | --- |
-| **Pricing** | **`$5 / 1,000` awards** (`$0.005/award`, `$0/mo`) | `$5,000–$15,000/yr` annual contract | Engineering & maintenance time |
+| **Pricing** | **`$3 / 1,000` awards** (`$0.003/award`; Gold **`$1.80/1k`**, `$0.00005` start, `$0/mo`) | `$5,000–$15,000/yr` annual contract | Engineering & maintenance time |
 | **Coverage & Source** | **Official USASpending.gov API v2 (contracts, grants, IDVs)** | Enterprise portal / tiered add-ons | Verbose nested JSON POST payloads |
 | **Proxies / API Keys** | **None required** | Enterprise login / gated API tier | Manual pagination & retry logic |
 | **Recompete Intelligence** | **Prime winner, USD value, agency, NAICS & `endDate`** | Web portal / manual CSV exports | Custom field normalization |
@@ -52,8 +52,17 @@ Add this to Claude Desktop, Claude Code, Cursor, VS Code, or Windsurf (or genera
 
 ## Transparent Pay-Per-Event Pricing
 
-- **Actor start:** `$0.001`
-- **Per extracted award (`award-extracted`):** `$0.005` (`$5` per `1,000` awards — already-seen `onlyNew` awards are free).
+- **Actor start (`apify-actor-start`):** `$0.00005` per run (per GB memory, min 1 event)
+- **Per extracted award (`award-extracted`):** already-seen `onlyNew` awards are free, with automatic Apify tier discounts up to **40% off**
+
+| Apify Plan Tier | Per Award (`award-extracted`) | Per 1,000 Awards | Volume Discount |
+| --- | --- | --- | --- |
+| **FREE** | `$0.003` | **`$3.00`** | Standard |
+| **BRONZE** | `$0.00255` | **`$2.55`** | 15% off |
+| **SILVER** | `$0.0021` | **`$2.10`** | 30% off |
+| **GOLD / PLATINUM / DIAMOND** | `$0.0018` | **`$1.80`** | **40% off** |
+
+> **Cost example:** Extracting `1,000` USASpending.gov federal contract awards, prime winners & recompete dates costs **`$3.00`** on Free (or **`$1.80`** on Gold) + `$0.00005` start — vs `$5,000–$15,000/yr` on GovWin or Bloomberg Gov.
 
 ## Example Input
 
@@ -82,10 +91,10 @@ Connect this Actor alongside all **22 Live APIs** in seconds:
 ---
 
 ### More Fast Zero-Proxy APIs by Victor (`vimplement` — 22 Live APIs)
-- **[SAM.gov US Federal Contracts API](https://apify.com/vimplement/sam-gov-federal-contracts-api)** (`$5/1k`) — Open US RFPs & `.gov`/`.mil` officer emails
-- **[US Federal Register Rules & Executive Orders API](https://apify.com/vimplement/federal-register-rules-executive-orders-api)** (`$5/1k`) — Executive Orders, Final Rules & comment deadlines
-- **[EU & Norway TED Public Tenders API](https://apify.com/vimplement/eu-ted-public-procurement-tenders-api)** (`$5/1k`) — Active EU/Nordic tenders & buyer emails
-- **[SEC Form D Startup Funding Leads](https://apify.com/vimplement/sec-form-d-startup-funding-leads-api)** (`$8/1k`) — Private USD rounds, CEOs & phones
-- **[ClinicalTrials.gov Studies & PI Contacts](https://apify.com/vimplement/clinicaltrials-gov-studies-contacts-api)** (`$4/1k`) — Recruiting biotech trials & emails
-- **[FDA 510(k) Medical Devices & Recalls](https://apify.com/vimplement/openfda-medical-devices-recalls-api)** (`$4/1k`) — Clearances & Class I recalls
+- **[SAM.gov US Federal Contracts API](https://apify.com/vimplement/sam-gov-federal-contracts-api)** (`$3/1k`) — Open US RFPs & `.gov`/`.mil` officer emails
+- **[US Federal Register Rules & Executive Orders API](https://apify.com/vimplement/federal-register-rules-executive-orders-api)** (`$2.50/1k`) — Executive Orders, Final Rules & comment deadlines
+- **[EU & Norway TED Public Tenders API](https://apify.com/vimplement/eu-ted-public-procurement-tenders-api)** (`$3/1k`) — Active EU/Nordic tenders & buyer emails
+- **[SEC Form D Startup Funding Leads](https://apify.com/vimplement/sec-form-d-startup-funding-leads-api)** (`$4/1k`) — Private USD rounds, CEOs & phones
+- **[ClinicalTrials.gov Studies & PI Contacts](https://apify.com/vimplement/clinicaltrials-gov-studies-contacts-api)** (`$2.50/1k`) — Recruiting biotech trials & emails
+- **[FDA 510(k) Medical Devices & Recalls](https://apify.com/vimplement/openfda-medical-devices-recalls-api)** (`$2.50/1k`) — Clearances & Class I recalls
 - **[Browse all 22 Zero-Proxy Apify APIs](https://apify.com/vimplement)** — GovCon, SEC EDGAR, FDA, jobs, docs, lead gen & AI search
